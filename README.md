@@ -28,3 +28,10 @@ We advice the use of a virtual python environment, like conda, virtualenv or pip
 ### Windows
 
 * Additionally Crossbar requires [Pywin32](https://crossbar.io/docs/Installation-on-Windows/#installing-the-dependencies) on Windows
+
+
+### Refrences
+
+* [labgrid](https://labgrid.readthedocs.io/en/latest/)
+* [Crossbar](https://github.com/crossbario/crossbar)
+* [Autobahn](https://autobahn.readthedocs.io)
