@@ -1,5 +1,7 @@
 # WAMP Server written in Python for the Labgrid project
 
+Backend router between a frontend and the labgrid coordinator. The router is implemented using the WAMP protocol and provides an interface for the frontend to interact with the labgrid coordinator. This repository contains the code for the backend router of a group project for a university course with the frontend implemented in a separate repository. The backend communicates with the frontend via WAMP and simple RPC calls and with the labgrid coordinator via its REST API.
+
 ## Usage
 
 To start the python backend router run following command in this directory.
